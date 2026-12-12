@@ -1,4 +1,4 @@
-# app/hr/agent.py
+# app/agent/hr_agent.py
 from __future__ import annotations
 
 from datetime import datetime
