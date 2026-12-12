@@ -1,0 +1,24 @@
+name: Bug report
+description: Something works wrongly or crashes
+labels: []
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ..."
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+  - type: input
+    id: where
+    attributes:
+      label: Where (file or endpoint)
+      placeholder: app/api/deps.py or POST /v1/completions
